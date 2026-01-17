@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI Editor",
+  "description": "A voice-controlled AI photo editor powered by Gemini 2.5 Flash Image and TTS. Edit images using natural language commands and receive helpful voice feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
